@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "Randall Johnsson", "type": "people", "meta": "Active now" },
+  { "id": 2, "name": "Random Michal Folder", "type": "file", "meta": "Edited 12m ago" },
+  { "id": 3, "name": "Kristinge Karand", "type": "people", "meta": "Active 2d ago" },
+  { "id": 4, "name": "files_krande_michelle.avi", "type": "file", "meta": "Added 12m ago" },
+  { "id": 5, "name": "Chat with Mike", "type": "chat", "meta": "Today" },
+  { "id": 6, "name": "Project List", "type": "list", "meta": "Empty" },
+  { "id": 7, "name": "Team Chat", "type": "chat", "meta": "Yesterday" },
+  { "id": 8, "name": "Notes List", "type": "list", "meta": "Empty" },
+  { "id": 9, "name": "Client Meeting", "type": "chat", "meta": "Today" },
+  { "id": 10, "name": "File Docs", "type": "file", "meta": "Last week" }
+]
