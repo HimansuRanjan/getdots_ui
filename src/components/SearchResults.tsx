@@ -26,7 +26,7 @@ const SearchResults = ({
   visibility,
   counts,
   onFilterChange,
-  onVisibilityChange
+//   onVisibilityChange
 }: Props) => {
   const [copiedId, setCopiedId] = useState<number | null>(null)
 
